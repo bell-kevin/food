@@ -1,0 +1,8 @@
+//Declare header files
+//Declare namespaces, if any
+
+//Function definitions go in this file
+
+#include <algorithm>
+#include "Logger.h"
+#include <sstream>
